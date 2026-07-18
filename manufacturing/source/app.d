@@ -5,7 +5,7 @@ import vibe.core.core : runApplication;
 import vibe.http.router : URLRouter;
 import vibe.http.server : HTTPServerSettings, listenHTTP;
 
-import uim.platform.dm;
+import uim.supplychain.dm;
 
 version(unittest) {
 } else

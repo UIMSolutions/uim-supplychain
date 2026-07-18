@@ -2,7 +2,7 @@ module uim.supplychain.dm.presentation.http.controllers.manufacturing_data;
 
 import std.conv : to;
 
-import uim.platform.dm;
+import uim.supplychain.dm;
 
 @safe:
 

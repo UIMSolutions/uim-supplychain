@@ -8,8 +8,8 @@ module uim.supplychain.service;
 public {
   import uim.framework;
 
-  import uim.platform.service.application;
-  import uim.platform.service.domain;
-  import uim.platform.service.infrastructure;
-  import uim.platform.service.presentation;
+  import uim.supplychain.service.application;
+  import uim.supplychain.service.domain;
+  import uim.supplychain.service.infrastructure;
+  import uim.supplychain.service.presentation;
 }

@@ -5,7 +5,7 @@
 *****************************************************************************************************************/
 module uim.supplychain.service.application;
 
-public {
-    import uim.platform.service.application.dto;
-    import uim.platform.service.application.usecases;
-}
+public:
+    import uim.supplychain.service.application.dto;
+    import uim.supplychain.service.application.usecases;
+

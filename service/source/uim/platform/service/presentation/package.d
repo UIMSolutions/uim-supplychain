@@ -5,7 +5,7 @@
 *****************************************************************************************************************/
 module uim.supplychain.service.presentation;
 
-import uim.platform.service.mixins.imports;
+import uim.supplychain.service.mixins.imports;
 public {
     mixin(GenerateImports!("uim.platform.service.presentation", ["http", "cli", "gui", "web"]));
 }

@@ -2,8 +2,8 @@ module uim.supplychain.dm.presentation.http.json_utils;
 
 import std.conv : to;
 
-import uim.platform.dm;
-import uim.platform.dm.domain.entities.manufacturing_entities;
+import uim.supplychain.dm;
+import uim.supplychain.dm.domain.entities.manufacturing_entities;
 
 @safe:
 

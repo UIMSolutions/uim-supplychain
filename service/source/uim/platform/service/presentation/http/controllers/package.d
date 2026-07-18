@@ -6,7 +6,7 @@
 module uim.supplychain.service.presentation.http.controllers;
 
 public {
-  import uim.platform.service.presentation.http.controllers.health;
-  import uim.platform.service.presentation.http.controllers.controller;
-  import uim.platform.service.presentation.http.controllers.manage;
+  import uim.supplychain.service.presentation.http.controllers.health;
+  import uim.supplychain.service.presentation.http.controllers.controller;
+  import uim.supplychain.service.presentation.http.controllers.manage;
 }

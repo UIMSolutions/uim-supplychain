@@ -1,6 +1,6 @@
 module uim.supplychain.service.application.usecases.id;
 
-import uim.platform.service;
+import uim.supplychain.service;
 
 mixin(ShowModule!());
 

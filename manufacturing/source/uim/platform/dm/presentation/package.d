@@ -1,3 +1,3 @@
 module uim.supplychain.dm.presentation;
 
-public import uim.platform.dm.presentation.http;
+public import uim.supplychain.dm.presentation.http;

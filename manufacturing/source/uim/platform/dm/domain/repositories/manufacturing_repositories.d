@@ -1,7 +1,7 @@
 module uim.supplychain.dm.domain.repositories.manufacturing_repositories;
 
-import uim.platform.dm.domain.entities.manufacturing_entities;
-import uim.platform.dm.domain.types;
+import uim.supplychain.dm.domain.entities.manufacturing_entities;
+import uim.supplychain.dm.domain.types;
 
 @safe:
 

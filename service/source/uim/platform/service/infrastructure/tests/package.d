@@ -1,5 +1,5 @@
 module uim.supplychain.service.infrastructure.tests;
 
 public:
-    import uim.platform.service.infrastructure.tests.repository;
-    import uim.platform.service.infrastructure.tests.store;
+    import uim.supplychain.service.infrastructure.tests.repository;
+    import uim.supplychain.service.infrastructure.tests.store;

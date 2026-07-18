@@ -1,6 +1,6 @@
 module uim.supplychain.service.application.usecases;
 
 public {
-    import uim.platform.service.application.usecases.id;
-    import uim.platform.service.application.usecases.tenant;
+    import uim.supplychain.service.application.usecases.id;
+    import uim.supplychain.service.application.usecases.tenant;
 }

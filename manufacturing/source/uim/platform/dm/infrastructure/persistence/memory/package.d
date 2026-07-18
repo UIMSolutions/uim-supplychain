@@ -1,3 +1,3 @@
 module uim.supplychain.dm.infrastructure.persistence.memory;
 
-public import uim.platform.dm.infrastructure.persistence.memory.manufacturing_repositories;
+public import uim.supplychain.dm.infrastructure.persistence.memory.manufacturing_repositories;

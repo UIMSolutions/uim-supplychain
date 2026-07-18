@@ -1,6 +1,6 @@
 module uim.supplychain.service.application.dto;
 
-import uim.platform.service;
+import uim.supplychain.service;
 
 mixin(ShowModule!());
 @safe:

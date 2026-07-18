@@ -1,6 +1,6 @@
 module uim.supplychain.dm.application.usecases.manage.dm_feature_tests;
 
-import uim.platform.dm;
+import uim.supplychain.dm;
 
 @safe unittest {
     auto repo = new MemoryProductionOrderRepository();

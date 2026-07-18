@@ -1,6 +1,6 @@
 module uim.supplychain.dm.presentation.http.controllers.health;
 
-import uim.platform.dm;
+import uim.supplychain.dm;
 
 @safe:
 

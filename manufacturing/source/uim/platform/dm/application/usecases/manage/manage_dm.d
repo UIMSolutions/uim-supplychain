@@ -2,11 +2,11 @@ module uim.supplychain.dm.application.usecases.manage.manage_dm;
 
 import std.string : toLower;
 
-import uim.platform.dm.application.dto;
-import uim.platform.dm.domain.entities.manufacturing_entities;
-import uim.platform.dm.domain.repositories.manufacturing_repositories;
-import uim.platform.dm.domain.services.dm_validator;
-import uim.platform.dm.domain.types;
+import uim.supplychain.dm.application.dto;
+import uim.supplychain.dm.domain.entities.manufacturing_entities;
+import uim.supplychain.dm.domain.repositories.manufacturing_repositories;
+import uim.supplychain.dm.domain.services.dm_validator;
+import uim.supplychain.dm.domain.types;
 
 @safe:
 

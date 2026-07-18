@@ -1,6 +1,6 @@
 module uim.supplychain.dm.infrastructure.container;
 
-import uim.platform.dm;
+import uim.supplychain.dm;
 
 @safe:
 

@@ -1,7 +1,7 @@
 module uim.supplychain.service.infrastructure;
 
 public {
-    import uim.platform.service.infrastructure.repositories;
-    import uim.platform.service.infrastructure.stores;
-    import uim.platform.service.infrastructure.tests;
+    import uim.supplychain.service.infrastructure.repositories;
+    import uim.supplychain.service.infrastructure.stores;
+    import uim.supplychain.service.infrastructure.tests;
 }

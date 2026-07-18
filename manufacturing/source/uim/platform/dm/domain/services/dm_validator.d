@@ -1,6 +1,6 @@
 module uim.supplychain.dm.domain.services.dm_validator;
 
-import uim.platform.dm.domain.entities.manufacturing_entities;
+import uim.supplychain.dm.domain.entities.manufacturing_entities;
 
 @safe:
 

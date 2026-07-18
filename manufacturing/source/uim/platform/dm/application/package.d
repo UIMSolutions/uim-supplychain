@@ -1,6 +1,6 @@
 module uim.supplychain.dm.application;
 
 public {
-    import uim.platform.dm.application.dto;
-    import uim.platform.dm.application.usecases;
+    import uim.supplychain.dm.application.dto;
+    import uim.supplychain.dm.application.usecases;
 }
