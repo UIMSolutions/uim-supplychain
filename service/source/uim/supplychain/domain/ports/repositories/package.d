@@ -3,9 +3,5 @@
 * License: Subject to the terms of the Apache 2.0 license, as written in the included LICENSE.txt file. 
 * Authors: Ozan Nurettin Süel (aka UI-Manufaktur UG *R.I.P*)
 *****************************************************************************************************************/
-module uim.supplychain.service.presentation;
+module uim.supplychain.service.domain.ports.repositories;
 
-import uim.supplychain.service.mixins.imports;
-public {
-    mixin(GenerateImports!("uim.platform.service.presentation", ["http", "cli", "gui", "web"]));
-}

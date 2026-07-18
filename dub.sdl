@@ -16,6 +16,7 @@ dependency "vibe-d" version="~>0.10.3"
 dependency "gtk-d" version="~>3.11.0"
 
 // Internal Dependencies
+dependency ":service" version="*"
 dependency ":manufacturing" version="*"
 
 // Neural networks
@@ -25,6 +26,7 @@ dependency ":manufacturing" version="*"
 sourceFiles "./source/app.d"
 
 // Subpackages
+subPackage "service"
 subPackage "manufacturing"
 
 buildRequirements "allowWarnings" "silenceDeprecations"

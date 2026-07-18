@@ -1,9 +1,10 @@
-module uim.supplychain.dm;
+module uim.dm;
 
 public {
-    import uim.supplychain.core;
-    import uim.supplychain.dm.domain;
-    import uim.supplychain.dm.application;
-    import uim.supplychain.dm.infrastructure;
-    import uim.supplychain.dm.presentation;
+    import uim.framework;
+    
+    import uim.dm.domain;
+    import uim.dm.application;
+    import uim.dm.infrastructure;
+    import uim.dm.presentation;
 }

@@ -6,7 +6,7 @@ license "Apache-2.0"
 targetName "uim-manufacturing-service"
 
 dependency "uim-framework" version="~>26.7.1"
-dependency "uim-supplychain" path=".."
+dependency "uim-supplychain:service" path=".."
 
 sourcePaths "source"
 importPaths "source"
