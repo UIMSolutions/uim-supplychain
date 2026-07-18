@@ -12,9 +12,11 @@ targetName "uim-supplychain"
 
 // External dependencies
 dependency "uim-framework" version="~>26.7.1"
+dependency "vibe-d" version="~>0.10.3"
+dependency "gtk-d" version="~>3.11.0"
 
 // Internal Dependencies
-// dependency ":server" version="*"
+dependency ":manufacturing" version="*"
 
 // Neural networks
 // dependency ":neural" version="*"
@@ -23,7 +25,7 @@ dependency "uim-framework" version="~>26.7.1"
 sourceFiles "./source/app.d"
 
 // Subpackages
-// subPackage "server"
+subPackage "manufacturing"
 
 buildRequirements "allowWarnings" "silenceDeprecations"
 buildOptions "ignoreDeprecations" "debugInfo"
